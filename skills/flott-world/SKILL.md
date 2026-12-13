@@ -1,0 +1,12 @@
+---
+name: flott-world
+description: "How to keep a workspace's world with `manage_world` — dated 3D scenes of chosen places and routes, built from the photos its cameras send there. Read this before turning a place's or route's world on (\"build the depot in 3D\", \"show me the yard as it was on Monday\"), switching a camera's photos in or out (\"use the road camera of truck 12 for the world\"), judging a scene (\"is the new scene any good\"), taking a photo out (\"remove that photo, it shows a person\"), or placing a site's scene on the map."
+---
+
+# Flott World
+
+The full guide is served by the Flott MCP server, so it always matches the tools you are about to call. Read it before doing this work:
+
+Call the Flott server's `use_skills` tool with `{ "action": "read", "skill": "flott-world" }`, then follow it.
+
+It teaches `manage_world`. If `use_skills` is not available, the Flott MCP server is not connected yet: ask the person to connect it (it signs them in to Flott the first time), or to follow https://mcp.flotthq.com/connect.
