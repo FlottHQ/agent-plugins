@@ -1,6 +1,6 @@
 ---
 name: flott-world
-description: "How to keep a workspace's world with `manage_world` — dated 3D scenes of chosen places and routes, built from the photos its cameras send there. Read this before turning a place's or route's world on (\"build the depot in 3D\", \"show me the yard as it was on Monday\"), switching a camera's photos in or out (\"use the road camera of truck 12 for the world\"), judging a scene (\"is the new scene any good\"), taking a photo out (\"remove that photo, it shows a person\"), or placing a site's scene on the map."
+description: "How to keep a workspace's world with `manage_world` — dated 3D scenes of chosen places and routes, built from the photos its cameras send there. Read this before turning a place's or route's world on (\"build the depot in 3D\", \"show me the yard as it was on Monday\"), switching a camera's photos in or out (\"use the road camera of truck 12 for the world\"), judging a scene (\"is the new scene any good\"), taking a photo out (\"remove that photo, it shows a person\"), placing a site's scene on the map, or importing a 3D model made elsewhere onto a place (\"load this Blender model of the yard\")."
 ---
 
 # Flott World
