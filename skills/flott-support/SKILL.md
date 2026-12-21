@@ -9,4 +9,4 @@ The full guide is served by the Flott MCP server, so it always matches the tools
 
 Call the Flott server's `use_skills` tool with `{ "action": "read", "skill": "flott-support" }`, then follow it.
 
-It teaches `manage_support`, which only a workspace's admins are offered. If `use_skills` is not available, the Flott MCP server is not connected yet: ask the person to connect it (it signs them in to Flott the first time), or to follow https://mcp.flotthq.com/connect.
+It teaches `manage_support`. If `use_skills` is not available, the Flott MCP server is not connected yet: ask the person to connect it (it signs them in to Flott the first time), or to follow https://mcp.flotthq.com/connect.
