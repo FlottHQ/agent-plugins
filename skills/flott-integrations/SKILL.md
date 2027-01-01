@@ -1,6 +1,6 @@
 ---
 name: flott-integrations
-description: "How to connect an API Flott does not know — the workspace's own system, a supplier's portal, any service with an OpenAPI file or documentation — with `manage_integrations`, so services, routines and agents can use it like Stripe. Read this before \"connect our delivery API\", \"here is our OpenAPI file\", \"can Flott read from X\", and when a tool of an integration the workspace made answers wrong or has to change."
+description: "How to connect an API Flott does not know — the workspace's own system, a supplier's portal, any service with an OpenAPI file or documentation — with `manage_integrations`, so services, routines and agents can use it like Stripe. Read this before \"connect our delivery API\", \"here is our OpenAPI file\", \"can Flott read from X\", and when a tool of an integration the workspace made answers wrong or has to change. It carries the shape of a definition, how to choose the few requests worth being tools, and what only an admin does."
 ---
 
 # Flott Integrations
