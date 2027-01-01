@@ -1,6 +1,6 @@
 ---
 name: flott-routines
-description: "How to make a Flott ROUTINE — the only thing in Flott that runs on its own — with the single `manage_routines` tool: choosing between a routine that needs no judgment, one that prepares data and then judges it, and one that is only a prompt; building its graph; wiring what starts it; declaring the inputs it needs so the agent on a channel can start it for a customer; testing and publishing it. Read this whenever the user wants to reuse or repeat something (\"save this so I can run it anytime\", \"every morning…\", \"whenever X happens…\", \"when a customer asks…\", \"when we tag the agent in the group\"), or whenever you are wiring a routine's steps."
+description: "How to make a Flott ROUTINE — the only thing in Flott that runs on its own — with the single `manage_routines` tool: preparing data with steps and deciding with Decide; building its graph; wiring what starts it; declaring the inputs it needs so the agent on a channel can start it for a customer; testing and publishing it. Read this whenever the user wants to reuse or repeat something (\"save this so I can run it anytime\", \"every morning…\", \"whenever X happens…\", \"when a customer asks…\", \"when we tag the agent in the group\"), or whenever you are wiring a routine's steps."
 ---
 
 # Flott Routines
